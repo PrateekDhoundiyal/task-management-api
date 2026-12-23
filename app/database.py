@@ -30,8 +30,7 @@ class Base(DeclarativeBase):
 
 #what is sessionmaker?
 #It is a fn provided by sql alchemy that createsa factory for database sessions
-SessionLocal=sessionmaker(bind=engine)#whenever needed a database session is created using this engine
-db=SessionLocal() #This creates an actual session
+SessionLocal=sessionmaker(bind=engine)#whenever needed a database session is created using this engine #This creates an actual session
 
 #what is transaction?
  #it is complete cycle of a process from start to end . when a process is completed
