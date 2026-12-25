@@ -1,5 +1,5 @@
 from logging.config import fileConfig
-
+from app.models.user import UserModel
 from app.database import Base,engine
 from app.models.task import TaskModel
 
